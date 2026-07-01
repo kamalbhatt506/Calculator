@@ -1,0 +1,94 @@
+/* Body styling (poora page center me lane ke liye) */
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+
+    /* Background gradient */
+    background: linear-gradient(145deg,#2c3e50,#4b6584);
+
+    /* Center align calculator */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Calculator box */
+.calculator{
+    background: #2f3e50;
+    padding: 20px;
+    border-radius: 25px;
+    width: 320px;
+    margin: auto;
+
+    /* Inner shadow effect */
+    box-shadow: inset 10px 10px 20px rgba(0,0,0,0.4),
+                inset -10px -10px 20px rgba(255,255,255,0.05);
+}
+
+/* Display screen */
+#display{
+    width: calc(100% - 20px);
+    height: 60px;
+    border: none;
+    border-radius: 12px;
+    font-size: 22px;
+    padding: 10px;
+
+    /* Numbers right side se dikhenge (calculator jaisa) */
+    text-align: right;
+
+    margin-bottom: 15px;
+
+    /* Light background for display */
+    background: linear-gradient(145deg,#dfe6e9,#b2bec3);
+}
+
+/* Buttons container (grid layout) */
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4, 70px);
+    gap: 15px;
+    justify-content: center;
+}
+
+/* All buttons styling */
+button{
+    height: 70px;
+    width: 70px;
+    border: none;
+    border-radius: 15px; /* FIX */
+
+    font-size: 20px;
+    background: #6f8fa3;
+    color: white;
+    cursor: pointer;
+
+    /* Button shadow */
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.4),
+                -2px -2px 5px rgba(255,255,255,0.05);
+}
+
+/* Button click effect */
+button:active{
+    transform: scale(0.95);
+}
+
+/* Operator buttons (+ - * /) */
+.op{
+    background-color: #f4b400;
+    color: black;
+}
+
+/* Equal button */
+.equal{
+    background: #ff5722;
+}
+
+/* Heading styling */
+.text-center{
+    text-align:center;
+    color: rgb(252, 6, 6);
+}
